@@ -11,6 +11,7 @@ A curated list of job boards and resources for finding jobs in the Web3 industry
 
 ## Job Boards ✨
 
+- [CareerBoom](https://careerboom.ai) - AI career agent that searches jobs, tailors ATS resumes and cover letters, and applies with your approval.
 - [CryptoJobsList](https://cryptojobslist.com/) - A job board for blockchain and cryptocurrency positions.
 - [Web3 Career](https://web3.career/) - A job board with over 30,000 Web3 job listings.
 - [CryptoJobs](https://crypto.jobs/) - A job board for transitioning from Web2 to Web3.
